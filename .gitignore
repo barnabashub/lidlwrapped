@@ -1,0 +1,10 @@
+# személyes adatok – SOHA ne kerüljenek a repóba
+data/raw/
+data/demo_raw/
+data/.refresh_token
+data/category_overrides.json
+web/data.js
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

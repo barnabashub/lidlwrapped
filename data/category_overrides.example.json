@@ -1,0 +1,6 @@
+{
+  "_leírás": "Másold át category_overrides.json néven. Kulcs: terméknév (ahogy a nyugtán áll) vagy 'regex:' előtagú minta; érték: 'Főkategória/Alkategória'.",
+  "KOKUSZVÍZ 330ML": "Ital/Víz",
+  "regex:^parkside": "Nonfood/Barkács, autó",
+  "regex:protein ?(puding|ital)": "Tejtermék/Joghurt, kefir"
+}
